@@ -1,0 +1,67 @@
+X-Received: by 2002:a05:690c:c50d:b0:7b8:57ba:2daf with SMTP id 00721157ae682-7bcf546a303mr7470527b3.32.1777335009960;
+        Mon, 27 Apr 2026 17:10:09 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1777335009; cv=none;
+        d=google.com; s=arc-20240605;
+        b=iwV31XBO+IlOjanMHLS07M7nk+TlQ73xDUeLs99v9jjlwzyl2Gho9Z9QAiTs/2BS/4
+         6PUvyFXJ8MeY7dtVnK+edq453NNNINgbrOpW2eKp+W6vZklkfK1gr/GcqElLTa9Y/PFh
+         AbOB/lHMRCgCMysIKXJA54GJfZoTHlJQloPP4DUsNPkoMVFt0D0islg5yeJr3ZdNMnDQ
+         PhRcnRKFQVBvTriyb1l0yAsX8ACe1hOSXQrcO3VF0+HBLGZIhZgnQj39i/ypVMTwKdHd
+         B6jiEcjKa9PFDfGvDwzuR+c661REOL2e6qPv6IHuWJqDG8lg8I+49jXhOgepL4xndfUv
+         tlZA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:message-id:date:mime-version:from:content-transfer-encoding
+         :dkim-signature;
+        bh=LLP293lcfdepig/TglrS500RtX39P+sk42gEI50GMGs=;
+        fh=cZgTkZeDoebQ5I2uSYgFoDRlsQrtj4uVXYh1pN5cNRQ=;
+        b=V03HckRcQ+1pV0fZ6O1kTMIbVfc/twqpVKUNSv/T/Dzo23K+WFCnELdPrQxUxXkIgZ
+         Dm7THTBRHedf8sJO/rRj/Cr/L0FJkTnRe9YeWvijzkik+nZLsapRczVQaLaEX+ee1rgM
+         ZlZwpc1W8MBqJO29JlyiymhDcOj0s07Ba79L34RotLxRV2K+UWdla99/pMmH6qn12nIS
+         zwgyHhNdN6sNlAop09XrE6znZJFtbX8ljOV4QORBsowD4eO6GvZCTmC+4couRqu1bEDz
+         bbTItvoZlBk7jxUDBNNEq/K2KJF5JjaIZoc5xh2QoyD3rNvcEvf4D8qR0D31OwvtOVJx
+         siLA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; gmr-mx.google.com;
+       dkim=pass header.i=@icloud.com header.s=1a1hai header.b=wsxr9Azt;
+       spf=pass (google.com: domain of obayk@icloud.com designates 57.103.89.223 as permitted sender) smtp.mailfrom=obayk@icloud.com;
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=icloud.com
+Return-Path: <obayk@icloud.com>
+Received: from outbound.ci.icloud.com (ci-2005j-snip4-2.eps.apple.com. [57.103.89.223])
+        by gmr-mx.google.com with ESMTPS id 00721157ae682-7bcf09b1467si309947b3.4.2026.04.27.17.10.09
+        for <14158551619.14155706408.bnxkjrrjjr@txt.voice.google.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Mon, 27 Apr 2026 17:10:09 -0700 (PDT)
+Received-SPF: pass (google.com: domain of obayk@icloud.com designates 57.103.89.223 as permitted sender) client-ip=57.103.89.223;
+Authentication-Results: gmr-mx.google.com;
+       dkim=pass header.i=@icloud.com header.s=1a1hai header.b=wsxr9Azt;
+       spf=pass (google.com: domain of obayk@icloud.com designates 57.103.89.223 as permitted sender) smtp.mailfrom=obayk@icloud.com;
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=icloud.com
+Received: from outbound.ci.icloud.com (unknown [127.0.0.2])
+	by p00-icloudmta-asmtp-us-central-1k-100-percent-10 (Postfix) with ESMTPS id 880E618007C5
+	for <14158551619.14155706408.bnxkjrrjjr@txt.voice.google.com>; Tue, 28 Apr 2026 00:10:08 +0000 (UTC)
+X-ICL-Out-Info: HUtFAUMEWwJACUgBTUQeDx5WFlZNRAJCTQBAHVgGRQReC0kHTVIPDx9bGUoGdwJRHFYNV0NUBF9QXxwOAlUKSxt5EVABWB5WXloXXk1FCA9BGRBWAVhWXQVNGlwYWQ8cE1BWWg5bBEcUFxtcABcbRgIEIwJfAEUCXglWATAXD1ZNUBtfAkIPHBNWFRMAXg8PTAlIBC4BWgpDFEx2LAZGBkQJSh5VAC8BXQE5cC8BUgRHCU9xXXcCURxWDVdDVARfThkMSh1SVlsTVRdGCQ==
+Dkim-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=icloud.com; s=1a1hai; t=1777335009; x=1779927009; bh=LLP293lcfdepig/TglrS500RtX39P+sk42gEI50GMGs=; h=Content-Type:From:Mime-Version:Date:Message-Id:To:x-icloud-hme; b=wsxr9AztvdOLcc8Mrfi/gc8l8YVHZE7WY5ZWUBogDyS3whknOwmPGSKDYfvJy921CKZy4pOtpTkxCkXmgnURi7WYSPmmtYvv77oRcyIuPXIELdqEoPvKCI+b5i5R9lW+04RQF1Wr3fTuRcMryCNSz2H/2E4HeuUUnINyIjss5FNp122Tz0rP7W6W/bkDPcpKVEghT2cCJ1EN5uV/9atUSUPz3Dkgk00q609WaM9XsK1PlN7j63zxZV2j+gn8YbKwsR5tX6LhYjQ347dAhP6zwvyAk8BBCrhIcNakqIBaPOt035z99laoJNKZYqpGqQyWQhxA7t75+nmeeEEunFfYcw==
+Received: from smtpclient.apple (unknown [17.57.156.36])
+	by p00-icloudmta-asmtp-us-central-1k-100-percent-10 (Postfix) with ESMTPSA id EFF8A18000AE
+	for <14158551619.14155706408.bnxkjrrjjr@txt.voice.google.com>; Tue, 28 Apr 2026 00:10:07 +0000 (UTC)
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+From: Obay Kahala <obayk@icloud.com>
+Mime-Version: 1.0 (1.0)
+Date: Mon, 27 Apr 2026 17:09:37 -0700
+Message-Id: <007C6183-4EA1-4402-87D3-8ACB696707B0@icloud.com>
+To: 14158551619.14155706408.BNXkJRrjJr@txt.voice.google.com
+X-Mailer: iPad Mail (22H352)
+X-Authority-Info-Out: v=2.4 cv=VIHQXtPX c=1 sm=1 tr=0 ts=69effae0
+ cx=c_apl:c_pps:t_out a=2G65uMN5HjSv0sBfM2Yj2w==:117
+ a=2G65uMN5HjSv0sBfM2Yj2w==:17 a=s5jvgZ67dGcA:10 a=IkcTkHD0fZMA:10
+ a=A5OVakUREuEA:10 a=x7bEGLp0ZPQA:10 a=RD_zE-rrvt0A:10
+ a=VkNPw1HP01LnGYTKEx00:22 a=xHd6-RG28-R7L8GSiPsA:9 a=QEXdDO2ut3YA:10
+X-Proofpoint-Spam-Details-Enc: AW1haW4tMjYwNDI3MDI1NSBTYWx0ZWRfX+XxIdKEb9SCV
+ rfyMZP5dU9WrykZ4RdmQXonUSTD+/8iJQMyGgQdDUVNl8x2jYe/4jlOQmus/1pgK3XTMVTnQB0S
+ CCYFKT/9R2lxKABHA51K6s2rm1ZpPAPtFhnUWyCPb45RjpeQqt9Xi8mJPTSYj2zm47CSmzx2neQ
+ c5VLQxt4RQvN8B+08I7KvQX2oEUXvF7oZDC0eLGnN7C9Anan2QyqY5vF5Bw92pgRtdrPcj+jutc
+ sc9EOSOMwIKHCJzGhszD8wJ6MsLOwSkCea+92DEpAEPuIC416NMs36YpXH7RWkL3WxPvk10d2fN
+ OheuGS6EXRRWjO3a5Ek9F2iI81tAudKMqnoOyv1dcBVnYcxXUXwv4RPEv0V1YI=
+X-Proofpoint-ORIG-GUID: IhYBxyTnkcHSi_wvI4dCk6RJocK1IPKt
+X-Proofpoint-GUID: IhYBxyTnkcHSi_wvI4dCk6RJocK1IPKt
+
